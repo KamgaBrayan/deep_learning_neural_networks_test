@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/brayanarmel/Documents/5GI/TP/deep_learning_engineering_test/mlruns/0/models/m-4ad062d4ee1c4d9593aef5a1af2df97e/artifacts
+creation_timestamp: 1758822048021
+experiment_id: '0'
+last_updated_timestamp: 1758822091649
+model_id: m-4ad062d4ee1c4d9593aef5a1af2df97e
+model_type: null
+name: mnist-modelmnist_model_with_workflow
+source_run_id: 15f1451d4e8142dc9591907fd594abc8
+status: 2
+status_message: null
