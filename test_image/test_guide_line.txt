@@ -1,0 +1,12 @@
+{
+  "image": [
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+    ...
+  ]
+}
+
+// Note: The "image" array should contain 784 integers (28x28 pixels) representing grayscale values from 0 to 255.
+// The above snippet shows the structure of the JSON file. The actual pixel values should be filled in to represent the desired image.
+
+// Comments are not permotted in JSON files. After inserting the pixel values, ensure to remove any comments before using the file.
