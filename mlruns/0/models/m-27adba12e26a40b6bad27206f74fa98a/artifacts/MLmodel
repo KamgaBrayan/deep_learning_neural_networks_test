@@ -1,0 +1,29 @@
+artifact_path: file:C:/Users/brayanarmel/Documents/5GI/TP/deep_learning_engineering_test/mlruns/0/models/m-27adba12e26a40b6bad27206f74fa98a/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.12.6
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+is_signature_from_type_hint: false
+mlflow_version: 3.4.0
+model_id: m-27adba12e26a40b6bad27206f74fa98a
+model_size_bytes: 4313938
+model_uuid: m-27adba12e26a40b6bad27206f74fa98a
+prompts: null
+run_id: e224bc68975d43c88459aabae203cfad
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 784]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    10]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-29 17:14:45.871208'

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/brayanarmel/Documents/5GI/TP/deep_learning_engineering_test/mlruns/0/e224bc68975d43c88459aabae203cfad/artifacts
+end_time: 1761758102945
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e224bc68975d43c88459aabae203cfad
+run_name: RMSprop_experiment
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761757998420
+status: 3
+tags: []
+user_id: brayanarmel
